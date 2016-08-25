@@ -1,7 +1,7 @@
 Welcome to the Rainbow-Selection-Flux wiki!
 
 `
-Currently this effect only looks good in dark themes, but we'll support light themes soon.
+If your selected text is unreadable, you're probably using a dark theme. Check the tick box in the Plugin Settings panel labelled "Go Dark!" and the selection magic will use a dark-theme-optimized palette.
 `
 The plugin requires Shadow DOM to be enabled (it is enabled by default, but make sure it's not disabled if you're having problems).
 
